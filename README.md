@@ -57,5 +57,3 @@ python main.py --prompt "Schedule a follow-up for Ravi Kumar next week"
 - `schemas.py`: Pydantic models for data validation.
 - `main.py`: Entry point and CLI.
 
-## License
-MIT
